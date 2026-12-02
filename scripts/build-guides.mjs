@@ -271,6 +271,39 @@ function markdownToHtml(markdown) {
   return blocks.join("\n\n");
 }
 
+function plainFaqText(markdown) {
+  return markdown
+    .replace(/\[([^\]]+)\]\([^)]+\)/g, "$1")
+    .replace(/\*\*(.+?)\*\*/g, "$1")
+    .replace(/\*([^*]+)\*/g, "$1")
+    .replace(/\s+/g, " ")
+    .trim();
+}
+
+function extractFaq(body) {
+  const lines = body.split("\n").map((line) => line.trim());
+  const start = lines.findIndex((line) => /^## FAQ$/i.test(line));
+  if (start === -1) return [];
+
+  const questions = [];
+  for (const line of lines.slice(start + 1)) {
+    if (/^##(?:\s|$)/.test(line)) break;
+    if (/^###(?:\s|$)/.test(line)) {
+      questions.push({ question: plainFaqText(line.slice(3)), answerLines: [] });
+    } else if (line && questions.length) {
+      questions[questions.length - 1].answerLines.push(line);
+    }
+  }
+
+  if (!questions.length) throw new Error("FAQ requires at least one question and answer");
+  return questions.map(({ question, answerLines }) => {
+    if (!question) throw new Error("FAQ question is empty");
+    const answer = plainFaqText(answerLines.join(" "));
+    if (!answer) throw new Error(`FAQ question is missing an answer: ${question}`);
+    return { question, answer };
+  });
+}
+
 function loadArticles() {
   const articles = [];
   for (const file of fs.readdirSync(contentDir).sort()) {
@@ -323,6 +356,11 @@ function loadArticles() {
       throw new Error(`${file}: answerKicker, answerFigure, and answerNote must be set together`);
     }
     article.featured = Boolean(article.featured);
+    try {
+      article.faq = extractFaq(article.body);
+    } catch (error) {
+      throw new Error(`${file}: ${error.message}`);
+    }
     article.html = markdownToHtml(article.body);
     articles.push(article);
   }
@@ -831,6 +869,15 @@ ${sourcesHtml}
           { "@type": "ListItem", position: 3, name: article.title, item: canonical },
         ],
       },
+      ...(article.faq.length ? [{
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        mainEntity: article.faq.map((item) => ({
+          "@type": "Question",
+          name: item.question,
+          acceptedAnswer: { "@type": "Answer", text: item.answer },
+        })),
+      }] : []),
     ],
     body,
     source: article.slug,

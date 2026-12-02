@@ -1,5 +1,5 @@
 ---
-title: "A December Walking Challenge for Friends"
+title: "A 260,000-Step December Walking Challenge for Friends"
 description: "A 260,000-step goal over 24 days is about 5,417 steps a day for two friends, or 1,084 for ten. Split it across the hive."
 slug: december-walking-challenge-for-friends
 date: 2026-12-01
@@ -18,7 +18,7 @@ answerNote: "December 1–24, 2026. About 5,417 steps a day for two friends; abo
 eventCtaLead: "From December 1 to 24, a hive of two or more shares a 260,000-step Christmas mission."
 eventCtaLuma: "https://luma.com/z59v89yh?utm_source=buzzbuzz.club&utm_medium=referral"
 eventCtaEventbrite: "https://www.eventbrite.com/x/buzzbuzz-christmas-mission-a-260000-step-team-challenge-tickets-2005671985901?utm_source=buzzbuzz.club&utm_medium=referral"
-seoTitle: "December Walking Challenge for Friends"
+seoTitle: "A 260,000-Step December Walking Challenge for Friends"
 seoDescription: "Share 260,000 steps from December 1 to 24. Two friends need about 5,417 a day; ten need about 1,084. See the split and BuzzBuzz's Christmas mission."
 related:
   - what-is-a-hive
@@ -52,15 +52,27 @@ At a steady 100 steps a minute, the pace used in [how many steps is a 30-minute 
 
 Only steps from December 1 through 24 count toward the 260,000. A walk on the 25th is a nice walk. It does not go on this total.
 
-## Check the halfway mark, then adjust
+## Check the pace, then adjust
 
 On day 12 the hive is halfway through the 24 days, so 130,000 steps is an even pace. If you're behind, divide what's left by the days remaining, then by the number of walkers.
 
-Say four friends have 90,000 steps after 12 days. They have 170,000 steps and 12 days left, which is about 3,542 steps each a day, up from 2,709. That's still a walk most people can fit around work, and one longer weekend loop can take pressure off a travel day.
+Say four friends have 16,000 steps after 4 days. They have 244,000 steps and 20 days left, which is 3,050 steps each a day, up from 2,709.
 
-December will eat a few days. Parties, airports, and short afternoons all count as reasons the even split slips, not as reasons to quit. A 20-minute indoor loop still counts; [indoor steps](/guides/too-cold-to-walk-indoor-steps) are the same steps. If you walk after dark, the [guide to walking after the clocks go back](/guides/walking-after-the-clocks-go-back) covers light and a short minimum. Carry the phone or watch that is doing the counting, or a walk around the house will not show up.
+Say four friends have 90,000 steps after 12 days. They have 170,000 steps and 12 days left, which is about 3,542 steps each a day, up from 2,709. One longer weekend loop can take pressure off a travel day.
 
-Agree on a simple check-in, such as one photo from the walk, so the group sees more than a number. If you still need a group, start with [what a hive is](/guides/what-is-a-hive) and the [walking streak playbook](/guides/start-a-walking-streak-with-friends).
+December will eat a few days. Parties, airports, and short afternoons all count as reasons the even split slips, not as reasons to quit.
+
+## Walks that still count
+
+Optional ideas for the hive. They count toward the 260,000 from December 1 to 24, if you carry the phone or watch that is doing the counting.
+
+- An indoor loop around the house or a mall. [Indoor steps](/guides/too-cold-to-walk-indoor-steps) are the same steps.
+- A walk to the lights, a store, or a warm drink.
+- Ten minutes before a holiday movie.
+- An errand you'd usually drive.
+- A walk together if two of you are in the same place.
+
+Agree on a simple check-in, such as one photo from the walk. If you walk after dark, the [guide to walking after the clocks go back](/guides/walking-after-the-clocks-go-back) covers light and a short minimum.
 
 ## Where BuzzBuzz fits
 
@@ -70,4 +82,26 @@ The weekly hive goal does not run during the mission. It starts again the week o
 
 Get BuzzBuzz on the [App Store](https://apps.apple.com/us/app/buzzbuzz-step-tracker/id6767195595) or [Google Play](https://play.google.com/store/apps/details?id=com.buzzbuzz.steptracker).
 
-If you want a hive ready for December 1, start with [what a hive is](/guides/what-is-a-hive).
+If you still need a hive, start with [what a hive is](/guides/what-is-a-hive).
+
+## FAQ
+
+### Can one person do this?
+
+No. A hive of one does not get this mission. Two is the minimum.
+
+### How many steps does each person need a day?
+
+See the table above. Two friends need about 5,417 a day; ten need about 1,084.
+
+### What do we get if we finish?
+
+Everyone in the hive unlocks the Christmas room, an exclusive background for My Bee. The room is not for sale.
+
+### Do steps on December 25 count?
+
+No. Only steps from December 1 through 24 count toward the 260,000.
+
+### What happens to the weekly hive goal?
+
+It does not run during the mission. It starts again the week of December 28.
