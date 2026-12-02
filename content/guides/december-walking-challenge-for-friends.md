@@ -3,6 +3,7 @@ title: "A December Walking Challenge for Friends"
 description: "A 260,000-step goal over 24 days is about 5,417 steps a day for two friends, or 1,084 for ten. Split it across the hive."
 slug: december-walking-challenge-for-friends
 date: 2026-12-01
+updated: 2026-12-02
 category: with-friends
 questType: seasonal-quest
 readTime: "5 min"
@@ -14,6 +15,9 @@ draft: false
 answerKicker: "Shared December goal"
 answerFigure: "260,000 steps"
 answerNote: "December 1–24, 2026. About 5,417 steps a day for two friends; about 1,084 for a hive of ten."
+eventCtaLead: "From December 1 to 24, a hive of two or more shares a 260,000-step Christmas mission."
+eventCtaLuma: "https://luma.com/z59v89yh?utm_source=buzzbuzz.club&utm_medium=referral"
+eventCtaEventbrite: "https://www.eventbrite.com/x/buzzbuzz-christmas-mission-a-260000-step-team-challenge-tickets-2005671985901?utm_source=buzzbuzz.club&utm_medium=referral"
 seoTitle: "December Walking Challenge for Friends"
 seoDescription: "Share 260,000 steps from December 1 to 24. Two friends need about 5,417 a day; ten need about 1,084. See the split and BuzzBuzz's Christmas mission."
 related:
