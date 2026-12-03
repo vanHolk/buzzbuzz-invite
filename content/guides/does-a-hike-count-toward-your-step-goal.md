@@ -14,7 +14,7 @@ draft: false
 answerKicker: "Hike steps"
 answerFigure: "Yes, they count"
 answerNote: "The counter tallies footfalls. Effort and elevation do not show up in the step total."
-seoTitle: "Does Hiking Count as Steps? How Trail Days Show Up in Your Step Count"
+seoTitle: "Does Hiking Count as Steps? How Trail Days Add Up"
 seoDescription: "Yes, hike steps count. What your phone or watch records on a trail, why a hill feels harder per step, and how to make a hike day count with friends."
 related:
   - how-many-steps-is-1-mile

@@ -13,7 +13,7 @@ chips:
   - "📸 Photo prompts"
 featured: false
 draft: false
-seoTitle: "Fall Color Walk: Photo Prompts for an Autumn Walk (Solo or With Friends)"
+seoTitle: "Fall Color Walk: 12 Photo Prompts for an Autumn Walk"
 seoDescription: "Twelve daytime photo prompts for a fall color walk, solo or with friends, plus a one-week color challenge and why leaves change."
 related:
   - start-a-walking-streak-with-friends

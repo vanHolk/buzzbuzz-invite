@@ -15,7 +15,7 @@ draft: false
 answerKicker: "Trick-or-treating"
 answerFigure: "≈ 2,000 steps per mile of route"
 answerNote: "Plus the driveways. An estimate that depends on step length and the route."
-seoTitle: "How Many Steps Is Trick-or-Treating? (Route Math for Halloween Night)"
+seoTitle: "How Many Steps Is Trick-or-Treating? Halloween Route Math"
 seoDescription: "Trick-or-treating is about 2,000 steps for every mile of route, plus the driveways. How to estimate your Halloween night, and why kids out-step adults."
 related:
   - 10000-step-halloween-challenge
