@@ -3,6 +3,7 @@ title: "The Thanksgiving Walk: An Easy Plan for After Dinner"
 description: "Fridge the leftovers, pick a loop, let the slowest walker set the pace. Ten to twenty minutes, then pie."
 slug: thanksgiving-walk
 date: 2026-11-13
+updated: 2026-12-04
 category: with-friends
 questType: seasonal-quest
 readTime: "5 min"
@@ -31,7 +32,7 @@ The easiest Thanksgiving walk is 10 to 20 minutes, right after the leftovers go 
 
 ## The fourth Thursday
 
-Thanksgiving is the fourth Thursday in November. In 2026 it is Thursday, November 26, on the [OPM list of federal holidays](https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/).
+Thanksgiving is the fourth Thursday in November. The [OPM list of federal holidays](https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/) has the date for each year.
 
 ## Fridge the leftovers, then walk
 
