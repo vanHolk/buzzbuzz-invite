@@ -651,6 +651,13 @@ h1, h2, h3, .brand span, .kicker, .store-badge .badge-large, .event-cta-btn, .be
   color: var(--soft);
   font-size: 14px;
 }
+.site-footer .launchkoala-badge {
+  margin: 12px 0;
+}
+.site-footer .launchkoala-badge a {
+  max-width: 100%;
+  border-bottom: none;
+}
 .footer-links {
   display: flex;
   justify-content: center;
