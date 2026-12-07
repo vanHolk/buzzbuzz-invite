@@ -61,6 +61,8 @@ Send one plain text and pin it. “6,000 steps. One photo. We start tomorrow. No
 
 The seven-day playbook, including a missed Wednesday, is [start a walking streak with friends](/guides/start-a-walking-streak-with-friends). Follow that page for the week.
 
+If you're starting with one other person, here's [how to find a walking buddy](/guides/how-to-find-a-walking-buddy).
+
 If your group spans time zones, here’s [how to walk with friends who live far away](/guides/walk-with-friends-who-live-far-away).
 
 For a shared December step goal, use [a December walking challenge for friends](/guides/december-walking-challenge-for-friends).
