@@ -63,4 +63,6 @@ Rotate nudge duty each week. If the chat goes quiet, the person on duty can post
 
 For more on keeping the group small, read [what a hive is](/guides/what-is-a-hive). If your group wants a daily goal, use [the walking streak playbook](/guides/start-a-walking-streak-with-friends).
 
+If you also want someone to meet for a local loop, here's [how to find a walking buddy](/guides/how-to-find-a-walking-buddy).
+
 The photo of the bus stop will probably get more replies than the weekly total.
