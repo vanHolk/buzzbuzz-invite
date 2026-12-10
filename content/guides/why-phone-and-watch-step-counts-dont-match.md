@@ -66,6 +66,8 @@ Once you’ve sorted out which device to trust, pick one tally for comparing you
 
 [Download BuzzBuzz on the App Store](https://apps.apple.com/us/app/buzzbuzz-step-tracker/id6767195595) or [get it on Google Play](https://play.google.com/store/apps/details?id=com.buzzbuzz.steptracker).
 
+If you want to count steps from your watch, here’s [how to use BuzzBuzz with Apple Watch or Galaxy Watch](/guides/buzzbuzz-with-apple-watch-and-galaxy-watch).
+
 ## Same walk, two devices
 
 A phone counts steps while you carry it. Leave it on a desk, in a bag, or on a charger, and that stretch is missing from the phone. A watch counts from the wrist, so it keeps the walk the phone sat out. The list can be in the right order and the totals can still disagree.
