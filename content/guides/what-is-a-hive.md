@@ -3,6 +3,7 @@ title: "What Is a Hive? Why Small Walking Groups Beat Giant Leaderboards"
 description: "A small group of friends, a daily walk, and one check-in. Three to eight people, so a quiet day gets noticed."
 slug: what-is-a-hive
 date: 2026-11-06
+updated: 2026-12-11
 category: with-friends
 questType: hive-challenge
 readTime: "5 min"
@@ -39,9 +40,17 @@ You walk, or you get enough steps to clear a floor the group agreed on. Then one
 
 For a mixed group, 5,000–8,000 steps is a strong first week. A shift, a kid, or a long commute can still clear it. A shorter day counts as showing up. A [30-minute walk is about 3,000 steps](/guides/how-many-steps-is-a-30-minute-walk) at a steady pace. Treat the 3,000 as an estimate. Hills, strollers, and red lights move it, and the check-in stays one message. If one friend wears a watch and another only carries a phone, their counts won’t line up exactly. [Here’s why phone and watch step counts don’t match](/guides/why-phone-and-watch-step-counts-dont-match).
 
-The photo can be dull. A bakery window, a weird cloud, a dog in a coat, the corner you already pass on the way home. People open the picture. The step count can sit underneath. In BuzzBuzz that photo stays up for about a day, then leaves, so yesterday does not pile up. A group chat can do the same job. Send one picture and move on.
+The photo can be dull. A bakery window, a weird cloud, a dog in a coat, the corner you already pass on the way home. People open the picture. The step count can sit underneath. A group chat can do the same job. Send one picture and move on.
 
 Morning and evening both count. One friend can loop the block at 7 a.m. Another can walk after the school run. The hive shares the check-in. Start times can differ, and the day counts when the check-in shows up.
+
+## Who can join, and who sees what
+
+A hive works for family as well as friends. Invite parents, siblings, cousins, or other relatives. They can live in different countries, and each person's steps count on their own local day.
+
+A BuzzBuzz hive is private and invite-only. Only hive members see your steps, your bee, and your photos. BuzzBuzz has no public feed or leaderboard of strangers. Bee cam photos disappear after 24 hours.
+
+Any member can share the hive's invite link by text, chat, or email. The link opens an invite page that leads to joining that hive in the app. If someone needs to install BuzzBuzz, they can tap the same link again after installing it.
 
 ## What a hive is not
 
@@ -51,7 +60,7 @@ A coach and a calorie counter stay out too. The group is there to notice the wal
 
 ## How to start one this week
 
-1. **Invite people who already like you.** Three to eight friends who answer your texts.
+1. **Invite people who already like you.** Aim for three to eight friends or relatives who answer your texts.
 2. **Pick a floor you can hit.** 5,000–8,000 steps for week one. Raise it later, only after the check-ins are still arriving.
 3. **Agree on one check-in.** A photo, a step count, or a single “done.” One proof a day.
 4. **Name the group.** A silly name lasts longer than “Fitness Challenge 2.”

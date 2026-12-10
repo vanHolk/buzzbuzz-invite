@@ -3,6 +3,7 @@ title: "How to Walk With Friends Who Live Far Away"
 description: "Walk on your own local time and share a photo or step count with a few friends. Pick a rule that works on everyone's busiest day."
 slug: walk-with-friends-who-live-far-away
 date: 2026-11-27
+updated: 2026-12-11
 category: with-friends
 questType: quick-quest
 readTime: "4 min"
@@ -46,7 +47,11 @@ If you're considering a shared floor, use [the steps-in-a-mile guide](/guides/ho
 
 ## Where BuzzBuzz fits
 
-BuzzBuzz is a free step counter and social walking app for iOS and Android. You can build a hive with friends, see each other's daily steps, and share one photo a day through Bee cam diary. The photo disappears after 24 hours. It's a quick look at the street your friend walks down now, right down to the bakery they keep telling you about. You can also join weekly Color Hunt photo challenges.
+BuzzBuzz is a free step counter and social walking app for iOS and Android. Your hive can include friends and family in different countries, from parents and siblings to cousins and other relatives. The app counts everyone's steps on their own local day.
+
+The hive is private and invite-only. Your steps, bee, and photos are visible only to members of your hive. There's no public feed and no leaderboard of strangers. You can share one photo a day through Bee cam diary, and it disappears after 24 hours. It's a quick look at the street your friend walks down now, right down to the bakery they keep telling you about. You can also join weekly Color Hunt photo challenges.
+
+To bring someone into the hive, any member can send its invite link in a text, chat, or email. When they tap it, the invite page guides them to join that hive in BuzzBuzz. If they need the app, they install it first and tap the link again.
 
 Get BuzzBuzz on the [App Store](https://apps.apple.com/us/app/buzzbuzz-step-tracker/id6767195595) or [Google Play](https://play.google.com/store/apps/details?id=com.buzzbuzz.steptracker).
 
