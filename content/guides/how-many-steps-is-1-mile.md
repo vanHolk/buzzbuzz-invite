@@ -3,7 +3,7 @@ title: "How Many Steps Is 1 Mile?"
 description: "The answer depends on your step — but 2,000–2,500 is a surprisingly useful estimate."
 slug: how-many-steps-is-1-mile
 date: 2026-10-02
-updated: 2026-10-30
+updated: 2026-12-11
 category: step-nerd
 questType: quick-quest
 readTime: "5 min"
@@ -25,7 +25,7 @@ sources:
   - "[UNMC: Walking for fitness](https://www.unmc.edu/cfhl/resources/walking.html)"
 ---
 
-There is no exact conversion. A useful estimate for a lot of adults is **about 2,000–2,500 steps** in one mile. If your step is around 2.4–2.5 feet, the middle of that sketch is closer to **2,100–2,200 steps**. A shorter step means more steps for the same mile.
+**About 2,000 to 2,500 steps** make one mile for many adults. The exact count depends on your step length. If your step is around 2.4–2.5 feet, the middle of that sketch is closer to **2,100–2,200 steps**. A shorter step means more steps for the same mile.
 
 Treat the range as a sketch. Then check it against a walk you actually take.
 
