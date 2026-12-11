@@ -43,7 +43,7 @@ We checked each app's App Store listing, Google Play listing and website on Dece
 | Steps Club | iOS, Android | Free plan: 2 clubs and 5 friends. Plus is $4.99 a month or $19.99 a year | Clubs with a feed, live walks and emoji reactions. No leaderboards | Not a listed feature |
 | Pikmin Bloom | iOS, Android | Free to play, with in-game purchases | Game with weekly team challenges and Party Walks you share by link | Postcards and scrapbook pictures |
 | Stepkin | iOS, Android | Free. Plus is $7.99 a month or $39.99 a year after a 7-day trial | Pet-buddy game. Add friends by code or QR and send high fives | Not a listed feature |
-| BuzzBuzz | iOS, Android | Free, no subscription. Optional bee skins and honey packs | Private, invite-only hive. Three to eight friends is the cozy sweet spot | One photo a day that disappears after 24 hours, plus a weekly Color Hunt |
+| BuzzBuzz | iOS, Android | Free, no subscription. Optional bee skins and honey packs | Private, invite-only hive. Starts with 8 members by default, can grow up to 16 through the hive's collective effort | One photo a day that disappears after 24 hours, plus a weekly Color Hunt |
 
 ## What each app does well
 
@@ -63,7 +63,7 @@ We checked each app's App Store listing, Google Play listing and website on Dece
 
 BuzzBuzz is free on iOS and Android, with no subscription. After you set up your account there is no paywall, so you can start walking right away. The Honey Shop sells optional bee skins and honey packs. Nothing in it is required.
 
-The group is a hive: a private, invite-only circle of friends. Only people you invite see your steps and photos, and there is no public leaderboard of strangers. Three to eight friends is the cozy sweet spot, small enough that everyone sees each other's walks.
+The group is a hive: a private, invite-only circle of friends. Only people you invite see your steps and photos, and there is no public leaderboard of strangers. A hive starts with 8 members by default and can grow up to 16 through the hive's collective effort. Three to eight friends is a cozy sweet spot, small enough that everyone sees each other's walks.
 
 Two things set it apart in this list. Bee cam diary lets you share one real photo a day with your hive, and it disappears after 24 hours. Color Hunt is a weekly photo prompt: find a color on your walk and share it. Photos are optional, so you can use BuzzBuzz as a plain step counter.
 

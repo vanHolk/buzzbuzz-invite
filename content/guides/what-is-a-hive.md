@@ -48,7 +48,7 @@ Morning and evening both count. One friend can loop the block at 7 a.m. Another 
 
 A hive works for family as well as friends. Invite parents, siblings, cousins, or other relatives. They can live in different countries, and each person's steps count on their own local day.
 
-A BuzzBuzz hive is private and invite-only. Only hive members see your steps, your bee, and your photos. BuzzBuzz has no public feed or leaderboard of strangers. Bee cam photos disappear after 24 hours.
+A BuzzBuzz hive is private and invite-only. Only hive members see your steps, your bee, and your photos. BuzzBuzz has no public feed or leaderboard of strangers. Bee cam photos disappear after 24 hours. A hive starts with 8 members by default and can grow up to 16 through the hive's collective effort.
 
 Any member can share the hive's invite link by text, chat, or email. The link opens an invite page that leads to joining that hive in the app. If someone needs to install BuzzBuzz, they can tap the same link again after installing it.
 
