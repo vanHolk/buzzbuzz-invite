@@ -21,6 +21,7 @@ import { fileURLToPath } from "node:url";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const contentDir = path.join(root, "content", "guides");
+const privacySource = "content/legal/privacy-policy.md";
 const outDir = path.join(root, "guides");
 const site = "https://buzzbuzz.club";
 const authorPath = "/about/michael-holker/";
@@ -113,7 +114,8 @@ function safeUrl(url) {
     url.startsWith("/") ||
     url.startsWith("#") ||
     url.startsWith("https://") ||
-    url.startsWith("http://")
+    url.startsWith("http://") ||
+    url.startsWith("mailto:")
   ) {
     return url;
   }
@@ -131,7 +133,7 @@ function inline(raw) {
       if (!href) throw new Error(`unsafe link: ${match[2]}`);
       html += `<a href="${escapeHtml(href)}">${escapeHtml(match[1])}</a>`;
     } else if (match[3] !== undefined) {
-      html += `<strong>${escapeHtml(match[3])}</strong>`;
+      html += `<strong>${inline(match[3])}</strong>`;
     } else {
       html += `<em>${escapeHtml(match[4])}</em>`;
     }
@@ -444,10 +446,13 @@ function storeBadges(prefix = "gp") {
     </nav>`;
 }
 
-function footerHtml({ trailCurrent = false } = {}) {
+function footerHtml({ trailCurrent = false, privacyCurrent = false } = {}) {
   const trail = trailCurrent
     ? `<span aria-current="page">Trail</span>`
     : `<a href="/guides">Trail</a>`;
+  const privacy = privacyCurrent
+    ? `<span aria-current="page">Privacy Policy</span>`
+    : `<a href="/privacy">Privacy Policy</a>`;
   return `<footer class="site-footer">
     <nav class="footer-links" aria-label="Footer">
       <a class="ig-link" href="https://www.instagram.com/buzzbuzz_stepcount/" target="_blank" rel="noopener me" aria-label="Follow BuzzBuzz on Instagram">
@@ -457,7 +462,7 @@ function footerHtml({ trailCurrent = false } = {}) {
       <span class="dot" aria-hidden="true">·</span>
       ${trail}
       <span class="dot" aria-hidden="true">·</span>
-      <a href="https://www.notion.so/BUZZBUZZ-Privacy-Policy-35988e07417f809ba9b1d6759e20817e" target="_blank" rel="noopener">Privacy Policy</a>
+      ${privacy}
     </nav>
     <div class="launchkoala-badge">
       <!-- Temporary LaunchKoala verification badge -->
@@ -496,6 +501,7 @@ function pageShell({
   bodyClass = "",
   headExtras = "",
   source = "guides",
+  robots = "index, follow, max-snippet:-1, max-image-preview:large",
 }) {
   const schemas = jsonLd.map((entry) => `  ${jsonScript(entry)}`).join("\n");
   return `<!DOCTYPE html>
@@ -510,7 +516,7 @@ function pageShell({
   <title>${escapeHtml(title)}</title>
   <meta name="description" content="${escapeHtml(description)}" />
   <meta name="author" content="BuzzBuzz" />
-  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large" />
+  <meta name="robots" content="${escapeHtml(robots)}" />
   <link rel="canonical" href="${escapeHtml(canonical)}" />
   <meta property="og:title" content="${escapeHtml(title)}" />
   <meta property="og:description" content="${escapeHtml(description)}" />
@@ -889,6 +895,36 @@ ${sourcesHtml}
   });
 }
 
+function renderPrivacy() {
+  const markdown = fs.readFileSync(path.join(root, privacySource), "utf8");
+  const titleLine = /^# ([^\r\n]+)\r?\n/.exec(markdown);
+  if (!titleLine) throw new Error(`Missing policy title in ${privacySource}`);
+
+  return pageShell({
+    title: "Privacy Policy | BuzzBuzz",
+    description: "How BuzzBuzz collects, uses, and shares information, and the choices you have.",
+    canonical: `${site}/privacy`,
+    robots: "index, follow",
+    ogType: "website",
+    image: defaultImage,
+    imageAlt: "BuzzBuzz",
+    source: "privacy",
+    comment: `Generated from ${privacySource} by scripts/build-guides.mjs. Do not edit by hand.`,
+    body: `  <header class="top">
+    ${brandHtml()}
+  </header>
+  <main id="main">
+    <article class="sheet">
+      <h1>${escapeHtml(titleLine[1])}</h1>
+      <div class="prose">
+${markdownToHtml(markdown.slice(titleLine[0].length))}
+      </div>
+    </article>
+  </main>
+  ${footerHtml({ privacyCurrent: true })}`,
+  });
+}
+
 function sourceDate(file) {
   const options = { cwd: root, encoding: "utf8" };
   const unchanged = spawnSync("git", ["diff", "--quiet", "HEAD", "--", file], options);
@@ -914,6 +950,7 @@ function writeSitemap(articles) {
   const templateDate = sourceDate("scripts/build-guides.mjs");
   const guideDates = articles.map((article) => sourceDate(`content/guides/${article.source}`));
   const generated = new Map([
+    ["privacy/index.html", { lastmod: [templateDate, sourceDate(privacySource)].sort().at(-1) }],
     ["guides/index.html", { lastmod: [templateDate, ...guideDates].sort().at(-1) }],
     ...articles.map((article, index) => [
       `guides/${article.slug}/index.html`,
@@ -965,6 +1002,9 @@ function writeOutput(articles) {
     fs.mkdirSync(dir, { recursive: true });
     fs.writeFileSync(path.join(dir, "index.html"), renderArticle(article, bySlug));
   }
+  const privacyDir = path.join(root, "privacy");
+  fs.mkdirSync(privacyDir, { recursive: true });
+  fs.writeFileSync(path.join(privacyDir, "index.html"), renderPrivacy());
   writeSitemap(articles);
 }
 
