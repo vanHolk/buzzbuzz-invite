@@ -11,7 +11,7 @@ chips:
 featured: false
 draft: false
 seoTitle: "Pikmin Bloom Alternatives for Low-Pressure Walks"
-seoDescription: "Want a cute walking game without always-on location? Compare Pikmin Bloom with BuzzBuzz, Stepkin and Steps & Beasts. Facts checked Dec 14, 2026."
+seoDescription: "Want a cute walking game that doesn't need your location? Compare Pikmin Bloom with BuzzBuzz, Stepkin and Steps & Beasts. Facts checked Dec 14, 2026."
 related:
   - social-walking-apps-compared
   - what-is-a-hive
@@ -45,7 +45,7 @@ If planting flowers on real streets and joining community events are what get yo
 | App | What the game follows | Cute collecting | Price | Playing with friends |
 | --- | --- | --- | --- | --- |
 | [Pikmin Bloom](https://pikminbloom.com/en/) | Steps plus required location access. Always-on access recommended | Pikmin, Decor Pikmin, flowers, postcards | Free to play with in-game purchases | Friends, Party Walk, weekly challenges in groups of up to 5, mushrooms |
-| [Stepkin](https://getstepkin.com/) | Apple Health or Health Connect steps. Approximate location only for optional weather. No location stored | Pet buddy, journey worlds, outfits | Free. Plus has a 7-day trial, then $39.99 a year or $7.99 a month | Walk with friends |
+| [Stepkin](https://getstepkin.com/) | Apple Health or Health Connect steps. Approximate location only for optional weather | Pet buddy, journey worlds, outfits | Free. Plus has a 7-day trial, then $39.99 a year or $7.99 a month | Walk with friends |
 | [Steps & Beasts](https://stepsandbeasts.app/) | Steps. Its site says no GPS needed | A Beast each day you hit your step goal, outfits | Free to download. Pro on iPhone is a subscription or one-time purchase. Prices vary by country | Share milestones, recaps and Beasts |
 | BuzzBuzz | Apple Health or Health Connect steps | Bee skins | Free with no subscription. Optional Honey Shop | Private, invite-only hive |
 
