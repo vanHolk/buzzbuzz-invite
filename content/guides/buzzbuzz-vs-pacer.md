@@ -22,6 +22,7 @@ sources:
   - "[Pacer: free step challenge app](https://www.mypacer.com/free-step-challenge-app)"
   - "[Pacer: walking app features and FAQ](https://www.mypacer.com/walking-app)"
   - "[Pacer Help Center: Premium features and subscriptions](https://support.mypacer.com/hc/en-us/articles/224553787-Pacer-Premium-Features-Subscriptions)"
+  - "[Pacer Help Center: syncing Garmin with Pacer on Android](https://support.mypacer.com/hc/en-us/articles/360054565072-How-to-Sync-Garmin-with-Pacer-Android)"
   - "[Pacer Help Center: privacy controls](https://support.mypacer.com/hc/en-us/articles/360020137691-Pacer-Privacy-Controls)"
   - "[Pacer Help Center: group and club challenge access](https://support.mypacer.com/hc/en-us/articles/42183061458317-Why-are-people-not-from-my-group-club-appearing-in-my-Group-Club-Challenge)"
   - "[BuzzBuzz: homepage FAQ](https://buzzbuzz.club/)"
@@ -47,7 +48,7 @@ Pacer's step challenges and leaderboard are free. Pacer Premium is an optional p
 
 Pacer is the better pick if your group wants a scoreboard and a finish date. Set up a challenge for most total steps, a daily step goal or distance, or split into teams for a team vs team challenge. A week-long office challenge gets a clear finish. A family that wants to keep it going can use an open-ended leaderboard. The invite link or code works for groups with both iPhones and Android phones.
 
-Pacer is also the better fit if you want to meet walkers through public clubs organized by location, language or interest, or compete in global challenges and weekly leagues. If you'd like one app for more of your fitness routine, Pacer offers GPS route maps, treadmill mode, calorie and weight tracking, virtual adventures and medals. It's also the better pick for Fitbit or Garmin users.
+Pacer is also the better fit if you want to meet walkers through public clubs organized by location, language or interest, or compete in global challenges and weekly leagues. If you'd like one app for more of your fitness routine, Pacer offers GPS route maps, treadmill mode, calorie and weight tracking, virtual adventures and medals. It's also a good pick for Fitbit or Garmin users. Garmin steps can reach Pacer through Apple Health or Health Connect, and Pacer's direct Garmin sync needs Premium.
 
 ## A private hive for a few friends
 
@@ -67,7 +68,7 @@ Even when a Pacer club is private, people outside the club can join its Group an
 
 ## Price
 
-Pacer is free to download, and you can create a challenge, invite people and follow the live leaderboard for free. Google Play lists Pacer as containing ads, with in-app purchases. The optional Premium subscription removes ads and adds an AI coach, workout videos, deeper insights, Garmin device sync on iOS, adventure challenges and streak repair.
+Pacer is free to download, and you can create a challenge, invite people and follow the live leaderboard for free. Google Play lists Pacer as containing ads, with in-app purchases. The optional Premium subscription removes ads and adds an AI coach, workout videos, deeper insights, direct Garmin device sync on iOS and Android, adventure challenges and streak repair.
 
 BuzzBuzz is free on iOS and Android, with no subscription and no paywall after account setup. The Honey Shop sells optional bee skins and honey packs.
 
