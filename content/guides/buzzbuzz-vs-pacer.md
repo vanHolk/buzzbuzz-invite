@@ -70,7 +70,7 @@ Even when a Pacer club is private, people outside the club can join its Group an
 
 Pacer is free to download, and you can create a challenge, invite people and follow the live leaderboard for free. Google Play lists Pacer as containing ads, with in-app purchases. The optional Premium subscription removes ads and adds an AI coach, workout videos, deeper insights, direct Garmin device sync on iOS and Android, adventure challenges and streak repair.
 
-BuzzBuzz is free on iOS and Android, with no subscription and no paywall after account setup. The Honey Shop sells optional bee skins and honey packs.
+BuzzBuzz is free on iPhone and Android, with no subscription and no paywall after account setup. The Honey Shop sells optional bee skins and honey packs.
 
 ## GPS, battery and watches
 
