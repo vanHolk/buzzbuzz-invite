@@ -36,7 +36,7 @@ Pacer's step challenges and leaderboard are free. Pacer Premium is an optional p
 
 | | Pacer | BuzzBuzz |
 | --- | --- | --- |
-| Platforms | iPhone and Android | iOS and Android |
+| Platforms | iPhone and Android | iPhone and Android |
 | Price | Free with ads, optional Pacer Premium subscription | Free, no subscription. Optional Honey Shop bee skins and honey packs |
 | Group style | Step challenges with a shared leaderboard, team vs team, walking clubs | Private, invite-only hive |
 | Group size | Pacer does not state a participant limit | 8 members by default, can grow up to 16 through the hive's collective effort |
