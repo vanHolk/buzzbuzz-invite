@@ -37,13 +37,13 @@ We checked each app's App Store listing, Google Play listing and website on Dece
 
 | App | Platforms | Price | Group style | Daily photo sharing |
 | --- | --- | --- | --- | --- |
-| Pacer | iOS, Android | Free, with an optional premium subscription | Challenges with a shared leaderboard, walking groups and clubs | Not a listed feature |
-| StepUp | iOS, Android | Free. The listing says no subscription and nothing behind a paywall | Private groups from a few friends to 15,000 people, leaderboards, group chat | Step stats can be shared on a photo. No photo diary |
-| Stridekick | iOS, Android | Free plan: public challenges, up to 7 days, 10 people. Private challenges need a paid plan, listed from $12.99 a month | Timed challenges: leaderboard, streak, target, virtual race | Not a listed feature |
-| Steps Club | iOS, Android | Free plan: 2 clubs and 5 friends. Plus is $4.99 a month or $19.99 a year | Clubs with a feed, live walks and emoji reactions. No leaderboards | Not a listed feature |
-| Pikmin Bloom | iOS, Android | Free to play, with in-game purchases | Game with weekly team challenges and Party Walks you share by link | Postcards and scrapbook pictures |
-| Stepkin | iOS, Android | Free. Plus is $7.99 a month or $39.99 a year after a 7-day trial | Pet-buddy game. Add friends by code or QR and send high fives | Not a listed feature |
-| BuzzBuzz | iOS, Android | Free, no subscription. Optional bee skins and honey packs | Private, invite-only hive. Starts with 8 members by default, can grow up to 16 through the hive's collective effort | One photo a day that disappears after 24 hours, plus a weekly Color Hunt |
+| Pacer | iPhone, Android | Free, with an optional premium subscription | Challenges with a shared leaderboard, walking groups and clubs | Not a listed feature |
+| StepUp | iPhone, Android | Free. The listing says no subscription and nothing behind a paywall | Private groups from a few friends to 15,000 people, leaderboards, group chat | Step stats can be shared on a photo. No photo diary |
+| Stridekick | iPhone, Android | Free plan: public challenges, up to 7 days, 10 people. Private challenges need a paid plan, listed from $12.99 a month | Timed challenges: leaderboard, streak, target, virtual race | Not a listed feature |
+| Steps Club | iPhone, Android | Free plan: 2 clubs and 5 friends. Plus is $4.99 a month or $19.99 a year | Clubs with a feed, live walks and emoji reactions. No leaderboards | Not a listed feature |
+| Pikmin Bloom | iPhone, Android | Free to play, with in-game purchases | Game with weekly team challenges and Party Walks you share by link | Postcards and scrapbook pictures |
+| Stepkin | iPhone, Android | Free. Plus is $7.99 a month or $39.99 a year after a 7-day trial | Pet-buddy game. Add friends by code or QR and send high fives | Not a listed feature |
+| BuzzBuzz | iPhone, Android | Free, no subscription. Optional bee skins and honey packs | Private, invite-only hive. Starts with 8 members by default, can grow up to 16 through the hive's collective effort | One photo a day that disappears after 24 hours, plus a weekly Color Hunt |
 
 ## What each app does well
 
@@ -61,7 +61,7 @@ We checked each app's App Store listing, Google Play listing and website on Dece
 
 ## Where BuzzBuzz fits
 
-BuzzBuzz is free on iOS and Android, with no subscription. After you set up your account there is no paywall, so you can start walking right away. The Honey Shop sells optional bee skins and honey packs. Nothing in it is required.
+BuzzBuzz is free on iPhone and Android, with no subscription. After you set up your account there is no paywall, so you can start walking right away. The Honey Shop sells optional bee skins and honey packs. Nothing in it is required.
 
 The group is a hive: a private, invite-only circle of friends. Only people you invite see your steps and photos, and there is no public leaderboard of strangers. A hive starts with 8 members by default and can grow up to 16 through the hive's collective effort. Three to eight friends is a cozy sweet spot, small enough that everyone sees each other's walks.
 

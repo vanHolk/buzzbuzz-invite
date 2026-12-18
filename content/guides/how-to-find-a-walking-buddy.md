@@ -53,7 +53,7 @@ At the end, ask if that start time would work on an ordinary week and if the rou
 
 ## When you can't meet up
 
-BuzzBuzz is a free step counter and social walking app for iOS and Android. It tracks daily steps, step goals, progress, and streaks. A hive can be just the two of you, following each other's walking progress. On days your schedules clash, walk separately and each post the view in Bee cam diary. You can post one photo a day, and it disappears after 24 hours. You can also try the weekly Color Hunt photo challenge together.
+BuzzBuzz is a free step counter and social walking app for iPhone and Android. It tracks daily steps, step goals, progress, and streaks. A hive can be just the two of you, following each other's walking progress. On days your schedules clash, walk separately and each post the view in Bee cam diary. You can post one photo a day, and it disappears after 24 hours. You can also try the weekly Color Hunt photo challenge together.
 
 Get BuzzBuzz on the [App Store](https://apps.apple.com/us/app/buzzbuzz-step-tracker/id6767195595) or [Google Play](https://play.google.com/store/apps/details?id=com.buzzbuzz.steptracker).
 

@@ -76,7 +76,7 @@ Agree on a simple check-in, such as one photo from the walk. If you walk after d
 
 ## Where BuzzBuzz fits
 
-BuzzBuzz is a free step counter and social walking app for iOS and Android. From December 1 to 24, 2026, a hive of two or more shares one Christmas mission: 260,000 steps, counted together. Reach it, and everyone in the hive unlocks the Christmas room, an exclusive background for My Bee with gifts under the tree and snow in the window. The room is not for sale. It shows up in Your items, and you apply it when you want.
+BuzzBuzz is a free step counter and social walking app for iPhone and Android. From December 1 to 24, 2026, a hive of two or more shares one Christmas mission: 260,000 steps, counted together. Reach it, and everyone in the hive unlocks the Christmas room, an exclusive background for My Bee with gifts under the tree and snow in the window. The room is not for sale. It shows up in Your items, and you apply it when you want.
 
 The weekly hive goal does not run during the mission. It starts again the week of December 28. [Elf Bee](/bees/elf-bee.html) is in the Honey Shop for Christmas if you want the hat.
 

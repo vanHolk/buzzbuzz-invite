@@ -18,7 +18,7 @@ related:
   - how-long-to-walk-10000-steps
 ---
 
-I started building BuzzBuzz in summer 2026. My brother and I had a challenge going: who could get an app into the store first? I won. The app still had to do something. I built and shipped it myself on iOS and Android.
+I started building BuzzBuzz in summer 2026. My brother and I had a challenge going: who could get an app into the store first? I won. The app still had to do something. I built and shipped it myself on iPhone and Android.
 
 I wanted a step counter that left a little room for company. Most step counters are good at telling you how far you walked. I wanted somewhere to share the walk itself, even if the most interesting thing about it was a dog in a raincoat.
 

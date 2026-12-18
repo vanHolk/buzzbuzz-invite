@@ -33,7 +33,7 @@ Yes. BuzzBuzz works with both Apple Watch and Samsung Galaxy Watch. Apple Watch 
 
 | | Apple Watch | Samsung Galaxy Watch |
 | --- | --- | --- |
-| Phone | iPhone with iOS 15.1 or later | Android |
+| Phone | iPhone software version 15.1 or later | Android |
 | Where watch steps come from | Apple Health | Health Connect via Samsung Health |
 | How to turn it on | Connect your Apple Watch in Settings | Turn on Health Connect in Settings |
 | When watch steps start counting | The next day | The next day |
@@ -42,7 +42,7 @@ Yes. BuzzBuzz works with both Apple Watch and Samsung Galaxy Watch. Apple Watch 
 
 ## Set up Apple Watch
 
-1. Check that your iPhone runs iOS 15.1 or later. The App Store lists BuzzBuzz as an iPhone app.
+1. Check that you have iPhone software version 15.1 or later. The App Store lists BuzzBuzz as an iPhone app.
 2. Connect your Apple Watch in Settings. Apple Health brings in the watch's steps, including the ones you take when you leave your phone behind.
 3. Check BuzzBuzz the next day. Watch steps count from the day after you connect.
 
@@ -65,7 +65,7 @@ While today's steps catch up, Home and Rewards on iPhone keep showing yesterday'
 
 - **Check Settings.** On iPhone, check that you connected your Apple Watch. On Android, check that you turned on Health Connect.
 - **Check the day.** If you connected today, give it until tomorrow before looking for watch steps in BuzzBuzz.
-- **Check your version.** On iPhone, check that you have iOS 15.1 or later. On Android, make sure you have the latest BuzzBuzz version from Google Play, since Galaxy Watch support is new.
+- **Check your version.** On iPhone, check that you have iPhone software version 15.1 or later. On Android, make sure you have the latest BuzzBuzz version from Google Play, since Galaxy Watch support is new.
 
 If your Galaxy Watch steps still don't show tomorrow, send feedback to [@buzzbuzz_stepcount on Instagram](https://www.instagram.com/buzzbuzz_stepcount/). Include your watch model, whether any watch steps appeared in BuzzBuzz, and what looked off. If you can see a count and it differs from your phone's, read [why phone and watch step counts don't match](/guides/why-phone-and-watch-step-counts-dont-match).
 

@@ -47,7 +47,7 @@ If you're considering a shared floor, use [the steps-in-a-mile guide](/guides/ho
 
 ## Where BuzzBuzz fits
 
-BuzzBuzz is a free step counter and social walking app for iOS and Android. Your hive can include friends and family in different countries, from parents and siblings to cousins and other relatives. The app counts everyone's steps on their own local day.
+BuzzBuzz is a free step counter and social walking app for iPhone and Android. Your hive can include friends and family in different countries, from parents and siblings to cousins and other relatives. The app counts everyone's steps on their own local day.
 
 The hive is private and invite-only. Your steps, bee, and photos are visible only to members of your hive. There's no public feed and no leaderboard of strangers. You can share one photo a day through Bee cam diary, and it disappears after 24 hours. It's a quick look at the street your friend walks down now, right down to the bakery they keep telling you about. You can also join weekly Color Hunt photo challenges.
 
