@@ -37,7 +37,7 @@ The Stridekick details were checked against its own site and help center on Dec 
 
 | | Stridekick | BuzzBuzz |
 | --- | --- | --- |
-| Platforms | iOS, Android | iOS, Android |
+| Platforms | iPhone, Android | iPhone, Android |
 | Price | Free plan. Pro from $12.99/month or $139.99/year. Unlimited starts at $18/user/year | Free, no subscription. Optional bee skins and honey packs |
 | Private groups | Free challenges are public. Pro and Unlimited support private, invite-only challenges | Private, invite-only hive. 8 members by default, can grow up to 16 through the hive's collective effort |
 | Format | Timed challenges in five modes on the free plan, plus one-on-one Duels | Ongoing daily walking with friends |
@@ -59,7 +59,7 @@ A BuzzBuzz hive gives friends a private, invite-only place to share their daily 
 
 Bee cam lets you share one photo a day with your hive. It disappears after 24 hours. Color Hunt gives you a weekly photo prompt if you want something to look for on your usual route. Photos are optional, so a walk with your phone in your pocket counts just fine.
 
-BuzzBuzz is free on iOS and Android. Get it on the [App Store](https://apps.apple.com/us/app/buzzbuzz-step-tracker/id6767195595) or [Google Play](https://play.google.com/store/apps/details?id=com.buzzbuzz.steptracker). For wrist tracking, BuzzBuzz reads Apple Watch steps via Apple Health on iPhone and Galaxy Watch steps via Samsung Health and Health Connect on Android. There's no watch app. See [the Apple Watch and Galaxy Watch guide](/guides/buzzbuzz-with-apple-watch-and-galaxy-watch).
+BuzzBuzz is free on iPhone and Android. Get it on the [App Store](https://apps.apple.com/us/app/buzzbuzz-step-tracker/id6767195595) or [Google Play](https://play.google.com/store/apps/details?id=com.buzzbuzz.steptracker). For wrist tracking, BuzzBuzz reads Apple Watch steps via Apple Health on iPhone and Galaxy Watch steps via Samsung Health and Health Connect on Android. There's no watch app. See [the Apple Watch and Galaxy Watch guide](/guides/buzzbuzz-with-apple-watch-and-galaxy-watch).
 
 ## Free plans compared
 
