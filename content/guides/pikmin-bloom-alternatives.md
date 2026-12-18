@@ -51,9 +51,9 @@ If planting flowers on real streets and joining community events are what get yo
 
 ## What Pikmin Bloom asks of your phone
 
-Pikmin Bloom recommends choosing “Always” on iOS or “Allow all the time” on Android so it can follow your location in the background. Some features are limited without background access. Scopely Explore's privacy policy lists GPS, Wi-Fi access points and cell towers among the ways it determines location.
+Pikmin Bloom recommends choosing “Always” on iPhone or “Allow all the time” on Android so it can follow your location in the background. Some features are limited without background access. Scopely Explore's privacy policy lists GPS, Wi-Fi access points and cell towers among the ways it determines location.
 
-On iOS, Pikmin Bloom gets steps from Apple Health. On Android, you can use “Track with your phone” or Health Connect. If phone-tracked steps go missing on Android, the help center suggests turning off Battery Saver and setting the app's battery setting to “No Restrictions.” On iOS, Low Power Mode can disable sensors needed for step tracking.
+On iPhone, Pikmin Bloom gets steps from Apple Health. On Android, you can use “Track with your phone” or Health Connect. If phone-tracked steps go missing on Android, the help center suggests turning off Battery Saver and setting the app's battery setting to “No Restrictions.” On iPhone, Low Power Mode can disable sensors needed for step tracking.
 
 The [Pikmin Bloom Help Center](https://scopelyexplore.helpshift.com/hc/en/11-pikmin-bloom/faq/2010-faq-and-known-issues/) notes that during flower planting, an interrupted GPS signal can make the game think you've stopped even while you're walking. Stay in the same area or move too fast and you won't plant flowers. Your step total comes from a separate source, so steps logged indoors in Apple Health or on your phone can still count toward your step total. If you're taking your walk inside, try these [ways to get indoor steps](/guides/too-cold-to-walk-indoor-steps).
 
@@ -65,7 +65,7 @@ With friends, you can share a Party Walk by link or QR code, take on mushrooms, 
 
 ## A gentle habit with a bee
 
-BuzzBuzz fits a walk you'd take anyway. Bring a bee, pick a skin and share a little of the walk with friends. It's free on iOS and Android, with no subscription and no paywall after account setup. The optional Honey Shop sells bee skins and honey packs.
+BuzzBuzz fits a walk you'd take anyway. Bring a bee, pick a skin and share a little of the walk with friends. It's free on iPhone and Android, with no subscription and no paywall after account setup. The optional Honey Shop sells bee skins and honey packs.
 
 A [hive](/guides/what-is-a-hive) is private and invite-only. It has 8 members by default and can grow up to 16 through the hive's collective effort. A group of 3 to 8 friends is a cozy sweet spot. There's no public leaderboard of strangers.
 
