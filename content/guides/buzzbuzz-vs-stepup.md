@@ -31,7 +31,7 @@ StepUp facts were checked on [StepUp's website](https://thestepupapp.com/) on De
 
 | | StepUp | BuzzBuzz |
 | --- | --- | --- |
-| Platforms | iPhone and Android | iOS and Android |
+| Platforms | iPhone and Android | iPhone and Android |
 | Price | Free, no subscription or paywalled features. A small number of ads, with an optional in-app purchase to go ad-free | Free, no subscription or paywall after account setup. Optional Honey Shop sells bee skins and honey packs |
 | Group | Private groups for a few friends or up to 15,000 people. Join by invite link | Private, invite-only hive. 8 members by default, can grow up to 16 through the hive's collective effort |
 | Competition | Daily, weekly and monthly leaderboards. Custom ranges from 1 day to 1 year, Mystery Mode, walking bots, country and global rankings | Friends in your hive see each other's steps. No public leaderboard of strangers |
@@ -48,7 +48,7 @@ For an office challenge, decide whether you're ranking individuals or comparing 
 
 ## Where BuzzBuzz fits
 
-BuzzBuzz is free on iOS and Android, with no subscription and no paywall after account setup. A hive is private and invite-only. Friends in it can see each other's steps, and there's no public leaderboard of strangers. A hive has 8 members by default and can grow up to 16 through the hive's collective effort. Three to eight friends is a cozy sweet spot. The Honey Shop sells optional bee skins and honey packs.
+BuzzBuzz is free on iPhone and Android, with no subscription and no paywall after account setup. A hive is private and invite-only. Friends in it can see each other's steps, and there's no public leaderboard of strangers. A hive has 8 members by default and can grow up to 16 through the hive's collective effort. Three to eight friends is a cozy sweet spot. The Honey Shop sells optional bee skins and honey packs.
 
 Bee cam diary gives you one photo a day, and it disappears after 24 hours. A photo can show your friends the fog on your morning walk or the dog that refused to go home. Color Hunt gives the hive a weekly photo prompt. When the prompt sends you looking for a color, even the usual route gives you something to look for.
 
