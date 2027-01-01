@@ -57,6 +57,8 @@ A **shared streak** only survives if everybody hits the number. It is fun once p
 
 If a day dies, restart without a speech. The point is the next walk.
 
+If you're tempted to sit out the rest of the week, [pick a shorter walk for tomorrow](/guides/staying-motivated-to-walk).
+
 ## After the seven days
 
 Look at who is still texting. Keep the same floor for another week, or nudge it up by a thousand steps. Do not invent a new sport.

@@ -69,6 +69,8 @@ If a shared score sounds fun to both of you, try counting how many walks you eac
 
 Agree before anyone misses a walk. A miss is fine. Whoever can still make it walks solo and sends one photo. Skip the guilt texts. After two misses in a row, move the slot. If Thursday mornings keep getting swallowed by work, try Saturday before errands. For a group version, see [how to start a walking streak with friends](/guides/start-a-walking-streak-with-friends).
 
+If your buddy cancels and the couch looks good, try [a smaller version of your usual walk](/guides/staying-motivated-to-walk).
+
 ## A 2-week starter plan
 
 - **Week 1.** Put two 20-minute walks on the calendar and pick a loop you can finish on time.
